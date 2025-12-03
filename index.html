@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora Rojas | Portafolio Demo</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Fuente -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Slick Slider -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+<!-- ============================================================
+     NAVBAR
+============================================================ -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark blur-navbar">
+    <div class="container">
+        <a class="navbar-brand text-uppercase tracking-wide fw-bold" href="#">Aurora Rojas</a>
+        
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú mobile -->
+        <div class="offcanvas offcanvas-end bg-dark-panel" tabindex="-1" id="mobileMenu">
+            <div class="offcanvas-header justify-content-end pt-4 pe-4">
+                <button type="button" class="btn-close btn-close-white opacity-100" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            
+            <div class="offcanvas-body px-0 pt-2">
+                <ul class="navbar-nav text-uppercase tracking-wide mobile-nav-list">
+                    <li class="nav-item">
+                        <a class="nav-link mobile-link" href="#hero" data-bs-dismiss="offcanvas">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mobile-link" href="#series" data-bs-dismiss="offcanvas">Series</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mobile-link" href="#registros" data-bs-dismiss="offcanvas">Secciones</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link mobile-link" href="#contacto" data-bs-dismiss="offcanvas">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+</nav>
+
+<!-- ============================================================
+     HERO / PORTADA
+     Puedes cambiar textos y reutilizar el carrusel de fondo.
+============================================================ -->
+<header id="hero" class="vh-100 position-relative overflow-hidden d-flex align-items-center justify-content-center">
+
+    <!-- Carrusel de fondo (puedes cambiar o dejar solo 1 imagen) -->
+    <div id="heroCarousel" class="carousel slide carousel-fade position-absolute top-0 start-0 w-100 h-100 z-0" data-bs-ride="carousel" data-bs-pause="false">
+        <div class="carousel-inner w-100 h-100">
+            <div class="carousel-item active w-100 h-100">
+                <img src="https://static.wixstatic.com/media/efd3e0_f9f09d1c65984ad4a69a0f2f273b6e91~mv2_d_6016_4016_s_4_2.jpg/v1/fill/w_561,h_375,al_c,q_80,usm_0.66_1.00_0.01/efd3e0_f9f09d1c65984ad4a69a0f2f273b6e91~mv2_d_6016_4016_s_4_2.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Fondo 1">
+            </div>
+            <div class="carousel-item w-100 h-100">
+                <img src="https://static.wixstatic.com/media/efd3e0_50886e3bea0942ad819c6ada41eb08a1~mv2.jpg/v1/fill/w_250,h_375,al_c,q_80,usm_0.66_1.00_0.01/efd3e0_50886e3bea0942ad819c6ada41eb08a1~mv2.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Fondo 2">
+            </div>
+            <div class="carousel-item w-100 h-100">
+                <img src="https://static.wixstatic.com/media/efd3e0_a324579d4a444f6c83b504dcb8cf7aa4~mv2.jpg/v1/fill/w_561,h_375,al_c,q_80,usm_0.66_1.00_0.01/efd3e0_a324579d4a444f6c83b504dcb8cf7aa4~mv2.jpg" class="d-block w-100 h-100 object-fit-cover" alt="Fondo 3">
+            </div>
+        </div>
+    </div>
+
+    <!-- Capa oscura -->
+    <div class="overlay position-absolute top-0 start-0 w-100 h-100 z-1" style="background: rgba(0,0,0,0.5);"></div>
+
+    <!-- Contenido principal -->
+    <div class="container position-relative z-2 text-center text-white">
+        <div class="hero-frame animate-up">
+            <h1 class="display-1 fw-light tracking-wide mb-3">Título del portafolio</h1>
+            <p class="lead text-uppercase tracking-widest mb-4 opacity-75">
+                Aquí puedes describir el tipo de trabajo o disciplina que presentas
+            </p>
+            <a href="#series" class="btn-hero">Explorar contenido</a>
+        </div>
+    </div>
+
+</header>
+
+<!-- ============================================================
+     SECCIÓN 1: BLOQUE MIXTO TEXTO + CARRUSEL
+     Esta sección se puede DUPLICAR para cada serie o proyecto.
+============================================================ -->
+<section id="series" class="py-5 py-lg-6 series-section-soft text-white">
+    <div class="container">
+        <div class="row g-5 align-items-center series-row">
+
+            <!-- TEXTO -->
+            <div class="col-lg-6 order-lg-1">
+                <h2 class="h5 text-uppercase tracking-widest mb-3 text-soft-red">Sección demo</h2>
+                <h3 class="display-6 fw-light mb-3">Título de serie o proyecto</h3>
+
+                <p class="text-muted mb-3">
+                    En este bloque puedes describir una serie fotográfica, un proyecto documental
+                    o cualquier contenido principal del sitio. El texto es solo de ejemplo.
+                </p>
+                <p class="text-muted mb-4">
+                    Aquí puedes explicar de qué trata el trabajo, qué enfoque tiene, en qué contexto
+                    se realizó o cualquier información relevante para la persona que visita la web.
+                </p>
+
+                <span class="series-tag-pill text-uppercase small tracking-wide">
+                    Etiqueta · Categoría · Demo
+                </span>
+            </div>
+
+            <!-- CARRUSEL / IMÁGENES -->
+            <div class="col-lg-6 order-lg-2">
+                <div class="series-carousel-frame">
+                    <!-- Puedes dejar 1 sola imagen o varias dentro del carrusel -->
+                    <div id="seriesCarousel" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="https://dojiw2m9tvv09.cloudfront.net/10174/product/dsc-3106-aurora-rojas-brice-o7350.JPG"
+                                     class="d-block w-100" alt="Imagen demo 1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://dojiw2m9tvv09.cloudfront.net/10174/product/dsc-3106-aurora-rojas-brice-o7350.JPG"
+                                     class="d-block w-100" alt="Imagen demo 2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://dojiw2m9tvv09.cloudfront.net/10174/product/dsc-3106-aurora-rojas-brice-o7350.JPG"
+                                     class="d-block w-100" alt="Imagen demo 3">
+                            </div>
+                        </div>
+
+                        <!-- Controles (opcionales) -->
+                        <button class="carousel-control-prev series-control" type="button"
+                                data-bs-target="#seriesCarousel" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next series-control" type="button"
+                                data-bs-target="#seriesCarousel" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+
+                    <div class="series-caption small text-muted mt-2">
+                        Pie de imagen demo: aquí puedes describir brevemente el contenido visual.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 2: VARIANTE INVERTIDA
+     Texto a la derecha, imagen/carrusel a la izquierda.
+     También se puede repetir para más contenidos.
+============================================================ -->
+<section id="series2" class="py-5 py-lg-6 series-section-soft2 text-white">
+    <div class="container">
+        <div class="row g-5 align-items-center series-row">
+
+            <!-- IMAGEN / CARRUSEL IZQUIERDA -->
+            <div class="col-lg-6 order-lg-1">
+                <div class="series-carousel-frame-light">
+                    <div id="seriesCarousel2" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+
+                            <div class="carousel-item active">
+                                <img src="https://dojiw2m9tvv09.cloudfront.net/10174/product/dsc-3052-1-aurora-rojas-brice-o3563.JPG"
+                                     class="d-block w-100" alt="Imagen demo A">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://dojiw2m9tvv09.cloudfront.net/10174/product/dsc-3052-1-aurora-rojas-brice-o3563.JPG"
+                                     class="d-block w-100" alt="Imagen demo B">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="https://dojiw2m9tvv09.cloudfront.net/10174/product/dsc-3052-1-aurora-rojas-brice-o3563.JPG"
+                                     class="d-block w-100" alt="Imagen demo C">
+                            </div>
+
+                        </div>
+
+                        <!-- Controles (opcionales) -->
+                        <button class="carousel-control-prev series-control" type="button"
+                                data-bs-target="#seriesCarousel2" data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon"></span>
+                        </button>
+                        <button class="carousel-control-next series-control" type="button"
+                                data-bs-target="#seriesCarousel2" data-bs-slide="next">
+                            <span class="carousel-control-next-icon"></span>
+                        </button>
+                    </div>
+
+                    <div class="series-caption small mt-3">
+                        Esta área puede mostrar fotos, capturas de video o diagramas.
+                    </div>
+                </div>
+            </div>
+
+            <!-- TEXTO DERECHA -->
+            <div class="col-lg-6 order-lg-2">
+                <h2 class="h5 text-uppercase tracking-widest mb-3 text-soft-red">Sección invertida</h2>
+                <h3 class="display-6 fw-light mb-3">Bloque de contenido demo</h3>
+
+                <p class="text-muted mb-3">
+                    Esta sección sirve como variante visual: carrusel a la izquierda, texto a la derecha.
+                    Puedes usarla para destacar otra serie, proyecto o módulo de contenido.
+                </p>
+
+                <p class="text-muted mb-4">
+                    El texto es un ejemplo. Aquí puedes escribir instrucciones, descripciones o
+                    cualquier contexto que necesites.
+                </p>
+
+                <span class="series-tag-pill text-uppercase small tracking-wide">
+                    Sección reutilizable
+                </span>
+
+                <div class="mt-4">
+                    <a href="#contacto" class="btn-series-light">Llamado a la acción demo</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     GALERÍA DESTACADA CON SLICK (Center Mode)
+     Mantén esta sección si te gusta el efecto slider central.
+============================================================ -->
+<section id="galeria-destacada" class="py-5 py-lg-6 gallery-section-soft">
+    <div class="container">
+        <div class="row mb-4">
+            <div class="col-12 text-center">
+                <h2 class="h5 text-uppercase tracking-widest mb-2">Galería destacada</h2>
+                <h3 class="h2 fw-light mb-2">Carrusel con enlaces demo</h3>
+                <p class="text-muted mb-0">
+                    Cada imagen puede enlazar a otra sección del sitio o a una página externa.
+                </p>
+            </div>
+        </div>
+
+        <!-- Slick Slider -->
+        <div class="slick-center-gallery">
+            <div>
+                <a href="#series" class="gallery-slide-link">
+                    <img src="https://dojiw2m9tvv09.cloudfront.net/10174/product/dsc-3052-1-aurora-rojas-brice-o3563.JPG" alt="Enlace demo 1" />
+                    <span class="gallery-slide-caption">Enlace a sección 1</span>
+                </a>
+            </div>
+            <div>
+                <a href="#series2" class="gallery-slide-link">
+                    <img src="https://dojiw2m9tvv09.cloudfront.net/10174/product/dsc-3106-aurora-rojas-brice-o7350.JPG" alt="Enlace demo 2" />
+                    <span class="gallery-slide-caption">Enlace a sección 2</span>
+                </a>
+            </div>
+            <div>
+                <a href="#registros" class="gallery-slide-link">
+                    <img src="https://dojiw2m9tvv09.cloudfront.net/10174/product/dsc-3052-1-aurora-rojas-brice-o3563.JPG" alt="Enlace demo 3" />
+                    <span class="gallery-slide-caption">Enlace a sección 3</span>
+                </a>
+            </div>
+            <div>
+                <a href="#contacto" class="gallery-slide-link">
+                    <img src="https://dojiw2m9tvv09.cloudfront.net/10174/product/dsc-3106-aurora-rojas-brice-o7350.JPG" alt="Enlace demo 4" />
+                    <span class="gallery-slide-caption">Enlace a contacto</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN TIPO FICHAS / REGISTROS
+     Puedes usarla como blog, bitácora, notas, etc.
+============================================================ -->
+<section id="registros" class="py-5 py-lg-6">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <h2 class="h4 text-uppercase tracking-widest mb-3">Sección tipo fichas</h2>
+                <h3 class="h2 fw-light mb-4">Contenido repetible</h3>
+                <p class="text-muted mb-4">
+                    Este bloque está pensado para registrar notas, noticias, entradas de blog,
+                    registros de proceso o cualquier contenido breve.
+                </p>
+                <p class="text-muted">
+                    Puedes duplicar las tarjetas de la columna derecha o crear nuevas filas para
+                    mostrar más información.
+                </p>
+            </div>
+
+            <div class="col-lg-7">
+                <div class="row g-4">
+                    <!-- Tarjeta 1 -->
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 log-card p-3">
+                            <span class="badge badge-soft text-uppercase mb-2 small tracking-widest">Etiqueta 1</span>
+                            <h4 class="h6 text-white">Título de tarjeta demo</h4>
+                            <p class="small text-muted mb-0">
+                                Aquí puedes describir brevemente un registro, nota o evento.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 2 -->
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 log-card p-3">
+                            <span class="badge badge-soft text-uppercase mb-2 small tracking-widest">Etiqueta 2</span>
+                            <h4 class="h6 text-white">Otra tarjeta de ejemplo</h4>
+                            <p class="small text-muted mb-0">
+                                Esta estructura se puede copiar y adaptar a diferentes contenidos.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 3 -->
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 log-card p-3">
+                            <span class="badge badge-soft text-uppercase mb-2 small tracking-widest">Etiqueta 3</span>
+                            <h4 class="h6 text-white">Tarjeta adicional</h4>
+                            <p class="small text-muted mb-0">
+                                Puedes incluir imágenes pequeñas, links o más texto si lo necesitas.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 4 -->
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 log-card p-3">
+                            <span class="badge badge-soft text-uppercase mb-2 small tracking-widest">Etiqueta 4</span>
+                            <h4 class="h6 text-white">Ejemplo de ficha</h4>
+                            <p class="small text-muted mb-0">
+                                Ideal para bitácoras, notas de prensa o registros de trabajo.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>    
+</section>
+
+<!-- ============================================================
+     CONTACTO (FORMULARIO DEMO)
+============================================================ -->
+<section id="contacto" class="py-5 py-lg-6">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <h2 class="h4 text-uppercase tracking-widest mb-3">Contacto</h2>
+                <h3 class="h2 fw-light mb-4">Formulario de demostración</h3>
+                <p class="text-muted mb-4">
+                    Puedes usar este formulario como base para que las personas te escriban.
+                    Los datos son de ejemplo y pueden adaptarse según tus necesidades.
+                </p>
+                <p class="mb-1"><strong>Email demo:</strong> correo@ejemplo.com</p>
+                <p class="mb-0"><strong>Red social:</strong> @usuario_ejemplo</p>
+            </div>
+
+            <div class="col-lg-7">
+                <form>
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label small text-uppercase tracking-wide">Nombre</label>
+                        <input type="text" id="nombre" class="form-control" placeholder="Tu nombre">
+                    </div>
+                    <div class="mb-3">
+                        <label for="correo" class="form-label small text-uppercase tracking-wide">Correo</label>
+                        <input type="email" id="correo" class="form-control" placeholder="correo@ejemplo.com">
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensaje" class="form-label small text-uppercase tracking-wide">Mensaje</label>
+                        <textarea id="mensaje" rows="4" class="form-control" placeholder="Escribe tu mensaje aquí"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-custom w-100 rounded-0">Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="py-4 small text-muted text-center">
+    <div class="container">
+        <p class="mb-1">© 2025 Portafolio demo.</p>
+        <p class="mb-0">Este sitio es un ejemplo de maqueta de book de fotografía.</p>
+    </div>
+</footer>
+
+<!-- ============================================================
+     SCRIPTS
+============================================================ -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- jQuery (requerido por Slick) -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+<!-- Slick JS -->
+<script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+<script>
+  $(document).ready(function() {
+    $('.slick-center-gallery').slick({
+      centerMode: true,
+      centerPadding: '120px',
+      slidesToShow: 3,
+      arrows: true,
+      dots: true,
+      infinite: true,
+      responsive: [
+        {
+          breakpoint: 992,
+          settings: {
+            centerPadding: '60px',
+            slidesToShow: 1
+          }
+        },
+        {
+          breakpoint: 576,
+          settings: {
+            centerPadding: '30px',
+            slidesToShow: 1
+          }
+        }
+      ]
+    });
+  });
+</script>
+
+</body>
+</html>
